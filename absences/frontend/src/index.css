@@ -1,0 +1,8 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap');
+@import "tailwindcss";
+@theme { --font-sans: 'Manrope', system-ui, sans-serif; }
+@layer components {
+  .champ { @apply w-full rounded-xl border border-teal-900/15 bg-white px-4 py-2.5 focus:outline-2 focus:outline-teal-600; }
+  .btn { @apply rounded-xl bg-teal-700 px-5 py-2.5 font-semibold text-white hover:bg-teal-800; }
+  .carte { @apply rounded-2xl bg-white p-5 ring-1 ring-teal-900/10; }
+}

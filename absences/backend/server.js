@@ -107,4 +107,4 @@ app.delete('/api/absences/:id', admin, route(async (req, res) => {
 }))
 
 const port = process.env.PORT || 3001
-app.listen(port, enLigne ? '0.0.0.0' : '127.0.0.1', () => console.log('MongoDB connecté. Port ' + port))
+app.listen(process.env.PORT || 3001, '0.0.0.0', () => console.log('MongoDB connecté. API démarrée.'))
